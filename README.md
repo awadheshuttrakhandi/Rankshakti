@@ -1,16 +1,13 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090d,25:171b25,55:542323,80:9b4525,100:d49b42&height=270&section=header&text=Battle%20of%20Kings&fontSize=48&fontColor=ffd98a&fontAlignY=32&desc=⚔️&descAlignY=57&descSize=55&animation=fadeIn" width="100%" alt="Rankshakti  Golden Sword Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120d1d,50:2f6f9a,100:c99738&height=230&section=header&text=Rankshakti&fontSize=54&fontColor=f4d58a&fontAlignY=38&desc=Rise%20of%20the%20Lowest%20Rank%20%E2%80%A2%203D%20Open-World%20Anime%20RPG&descAlignY=62&descSize=17" alt="Rankshakti Banner" />
 </p>
 
-
-
 <p align="center">
+  <img src="https://img.shields.io/badge/Game-Rankshakti-c99738?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Engine-Three.js%20r128-000000?style=for-the-badge&logo=three.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Format-Single--File%20HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/Platforms-PC%20%26%20Mobile%20Touch-2f6f9a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Graphics-Default%20%7C%20GTA%20VI%20%7C%20Horror-c99738?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Modes-Story%20%7C%20Training%20%7C%20Zombie%20%7C%20Chaos-8a2be2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chakras-7%20Awakenings-8a2be2?style=for-the-badge" />
 </p>
 
 ---
