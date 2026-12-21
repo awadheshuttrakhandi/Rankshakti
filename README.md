@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090d,25:171b25,55:542323,80:9b4525,100:d49b42&height=270&section=header&text=Battle%20of%20Kings&fontSize=48&fontColor=ffd98a&fontAlignY=32&desc=⚔️&descAlignY=57&descSize=55&animation=fadeIn" width="100%" alt="Battle of Kings Golden Sword Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090d,25:171b25,55:542323,80:9b4525,100:d49b42&height=270&section=header&text=Battle%20of%20Kings&fontSize=48&fontColor=ffd98a&fontAlignY=32&desc=⚔️&descAlignY=57&descSize=55&animation=fadeIn" width="100%" alt="Rankshakti  Golden Sword Banner"/>
 </p>
 
 
@@ -17,7 +17,7 @@
 
 ## 📖 Overview
 
-**The Farmer — The First Adventure (Rise of the Lowest Rank)** is a full 3D open-world anime action RPG built in a single HTML file using **Three.js** and **procedural WebAudio**.
+**Rankshakti  (Rise of the Lowest Rank)** is a full 3D open-world anime action RPG built in a single HTML file using **Three.js** and **procedural WebAudio**.
 
 You begin as an **F-Rank farmer** in **Akiyama Kingdom**, competing in the shadow of a jealous "Chosen Main Character" (**Kael**). Rise through the ranks to **S-Rank**, awaken all **7 Chakras**, survive jungle assassin ambushes, rescue King Aldric's brother from the **Vampire Kingdom**, earn **King Sheru Bhai's** trust in **Samudra**, sail your own warship across the Great Ocean, and build **your own Ocean Kingdom & Personal Island**.
 
